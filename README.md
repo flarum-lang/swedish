@@ -1,37 +1,97 @@
 # Swedish language pack for [Flarum](https://flarum.org/)
 
-[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/swedish?color=success&label=stable)](https://packagist.org/packages/flarum-lang/swedish) 
-[![Latest Unstable Version](https://img.shields.io/packagist/v/flarum-lang/swedish?include_prereleases&label=unstable)](https://packagist.org/packages/flarum-lang/swedish) 
-[![License](https://img.shields.io/packagist/l/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish) 
-[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish/stats) 
-[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish/stats) 
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/swedish?color=success&label=stable)](https://packagist.org/packages/flarum-lang/swedish)
+[![License](https://img.shields.io/packagist/l/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/swedish)](https://packagist.org/packages/flarum-lang/swedish/stats)
 
-This language pack contains Swedish translations for Flarum (compatible with `2.0.0` or newer) and popular extensions. Full list of supported extensions is available below.
+Swedish translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`2.0.0`<!-- flarum-version-stop --> or newer.
+
+[Läs på svenska](https://github.com/flarum-lang/swedish/blob/2.x/README-sv.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 2.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 1.x? [Go to the language pack for Flarum 1.x](https://github.com/flarum-lang/swedish/tree/main).
+
+<!-- flarum-lines-stop -->
+
+
+## Translating
+
+**[Translate to Swedish on Weblate](https://weblate.rob006.net/languages/sv/flarum2/)**
+
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/flarum2) (`flarum2` branch, `translations/sv/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
+
+
+## Maintainers
+
+<!-- maintainers-start -->
+
+This language pack is maintained by [@Dzenan](https://github.com/Dzenan), [@gustjoha](https://github.com/gustjoha). New versions are published after a maintainer approves them, or automatically after about a week if nobody responds.
+
+<!-- maintainers-stop -->
 
 
 ## Installation
 
-To install this extension start by running the following command in your Flarum root folder:
+With [Composer](https://getcomposer.org/), in the directory of your forum:
 
-```
+<!-- install-command-start -->
+
+```console
 composer require "flarum-lang/swedish:*"
 ```
 
-Then activate the extension under _Admin Panel > Extensions_ section.<br>
-Lastly you can go to to the _Basics_ section and set the _Default Language_.
+<!-- install-command-stop -->
 
-If you ever need to update, just run `composer update flarum-lang/swedish` in your Flarum root folder.
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/swedish` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
 
 
-## Translation status for Flarum core
+## Updating
+
+```console
+composer update flarum-lang/swedish
+php flarum cache:clear
+```
+
+Extension Manager clears the cache by itself.
+
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/swedish:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/swedish/issues) or on the [forum](https://discuss.flarum.org/d/26393).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/sv/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/core/sv/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum2/sv/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/validation/sv/) |
 
-
-## Translation status for official extensions
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -61,8 +121,7 @@ If you ever need to update, just run `composer update flarum-lang/swedish` in yo
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Translation status for Friends of Flarum extensions
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
@@ -92,8 +151,7 @@ If you ever need to update, just run `composer update flarum-lang/swedish` in yo
 
 <!-- fof-extensions-list-stop -->
 
-
-## Translation status for community extensions
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
@@ -106,8 +164,7 @@ If you ever need to update, just run `composer update flarum-lang/swedish` in yo
 
 <!-- various-extensions-list-stop -->
 
-
-## Translation status for premium extensions
+### Premium extensions
 
 <!-- premium-extensions-list-start -->
 
@@ -117,10 +174,8 @@ If you ever need to update, just run `composer update flarum-lang/swedish` in yo
 <!-- premium-extensions-list-stop -->
 
 
-## Thanks
+## Credits
 
-A big thanks to both [@acarlsson](https://github.com/acarlsson) who created [the first Swedish language extension](https://github.com/acarlsson/flarum-ext-swedish) for Flarum, a lot of the initial translations came from that project. And also a big thanks to [@nlssn](https://github.com/nlssn) who not only picked up after [@acarlsson](https://github.com/acarlsson) but also maintained it for quite some time. Again, thank you guys!
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-## License
-
-Released under the MIT License. Please see the [LICENSE](https://github.com/gustjoha/flarum-swe/blob/main/LICENSE) file.
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/sv.js).
